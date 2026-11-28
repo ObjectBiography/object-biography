@@ -16,8 +16,8 @@ images:
     caption: Vietnamese-Made River Division 552 Patch
     alt: Close-up of a hand-embroidered shield-shaped patch reading RIVER DIVISION 552 and PBR, with a dragon over red, white, and blue stripes, a green patrol boat flying a U.S. flag, and a red, white, and gold base, below a subdued embroidered star.
   - src: /images/pierce-river-division-552-erdl-shirt-interior-stamp.jpg
-    caption: Interior Stamp, No Longer Legible
-    alt: Close-up of the shirt's interior showing faded camouflage print and a faint ink stamp that can no longer be read.
+    caption: Faded Interior Stamp with a Faint "69" Date
+    alt: Close-up of the shirt's interior showing faded camouflage print and a faint rubber-stamped marking, largely illegible.
   - src: /images/pierce-river-division-552-erdl-shirt-division-history-april-1969.jpg
     caption: River Division 552 Division History for April 1969, Listing GMG2 Pierce Under Charlie Patrol
     alt: Typed River Division 552 memorandum dated 8 May 1969, the division history for April 1969, listing patrol officers and boat crews, with GMG2 Pierce highlighted under Charlie Patrol.
@@ -43,7 +43,7 @@ description: A Vietnamese-tailored ERDL camouflage shirt named to PIERCE, with t
 ## Object Details
 
 * South Vietnamese ARVN-cut shirt in ERDL camouflage rip-stop material.
-* Size and date stamp no longer legible.
+* Rubber-stamped interior markings, largely faded. The size is no longer legible; a faint "69" for 1969 remains.
 * All insignia theater-made:
   * Hand-embroidered "U.S. NAVY" tape.
   * Hand-guided machine-embroidered "PIERCE" name tape.
