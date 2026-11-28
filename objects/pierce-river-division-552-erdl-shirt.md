@@ -24,6 +24,9 @@ images:
   - src: /images/pierce-river-division-552-erdl-shirt-division-history-may-1969.jpg
     caption: River Division 552 Division History for May 1969, Listing GMG2 Pierce Under Bravo Patrol
     alt: Typed River Division 552 memorandum, the division history for May 1969, listing patrol officers and boat crews, with GMG2 Pierce highlighted under Bravo Patrol.
+  - src: /images/pierce-river-division-552-erdl-shirt-division-history-june-1969.jpg
+    caption: River Division 552 Division History for June 1969, Listing GMG2 Pierce Among the Division's Other Personnel
+    alt: Second page of a typed River Division 552 monthly history, listing boat crews for the Echo/Whiskey, Golf/Delta, and X-Ray/Foxtrot patrols, followed by a list of other personnel that includes GMG2 Pierce with 10 patrols.
 date: 2026-11-28
 category:
   - Vietnam War
