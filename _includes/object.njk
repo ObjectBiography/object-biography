@@ -46,6 +46,7 @@ ogType: article
 
   <div class="detail-text">
     {{ content | safe }}
+    <p class="looking-for-note"><em>Have something similar? See <a class="accent-link" href="/looking-for/">what I&rsquo;m looking for</a>.</em></p>
   </div>
 
   {% set related = collections.objects | relatedObjects(tags, category, page.url, 3) %}
