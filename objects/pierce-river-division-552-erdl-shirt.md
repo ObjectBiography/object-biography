@@ -1,5 +1,5 @@
 ---
-title: River Division 552 ARVN-Cut ERDL Shirt with All Theater-Made Insignia, GMG2 Pierce
+title: River Division 552 ARVN-Cut ERDL Shirt with All Theater-Made Insignia, GMG2 Pierce, 1969
 subtitle: Vietnam War
 thumbnail: /images/pierce-river-division-552-erdl-shirt-600x600.jpg
 images:
