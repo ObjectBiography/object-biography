@@ -1,5 +1,5 @@
 ---
-title: 3rd Battalion, 7th SFG(A) Team Shirts — Task Force 73 and ODA 781 "Murcielagos," 2006
+title: 3rd Battalion, 7th SFG(A) Team Shirts — Task Force 73 and ODA 781 "Murcielagos," 2006 Afghanistan
 subtitle: Global War on Terrorism
 thumbnail: /images/3-7-sfg-task-force-73-oda-781-shirts-600x600.jpg
 images:

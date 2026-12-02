@@ -1,5 +1,5 @@
 ---
-title: 5th SFG(A) High Cut Helmet Group — 18C / 18Z Master Sergeant
+title: 5th SFG(A) High Cut Helmet Group — 18C / 18Z Master Sergeant, Afghanistan, Iraq, and Syria
 thumbnail: /images/5th-sfg-helmet-group-600x600.jpg
 images:
   - src: /images/5th-sfg-helmet-group-1200x1200.jpg

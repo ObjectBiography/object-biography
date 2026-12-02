@@ -1,5 +1,5 @@
 ---
-title: 7th SFG(A) Team Caps and Patch — ODA 7226 "Los Fantasmas," 2007–13
+title: 7th SFG(A) Team Caps and Patch — ODA 7226 "Los Fantasmas," 2007–13 Afghanistan
 subtitle: 2nd Battalion, 7th Special Forces Group (Airborne)
 thumbnail: /images/oda-7226-caps-patch-group-600x600.jpg
 images:
