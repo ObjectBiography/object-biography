@@ -84,9 +84,9 @@ description: A high-cut ACH helmet, MultiCam field shirt, boots, and a flag flow
 * Original ownership and service use confirmed through direct correspondence with the veteran
 
 ### Sources
-* Handwritten service statement by the veteran, written for the collector in 2026, signed with his name and hometown. Source of the service dates, duty positions, awards, and qualifications above. Held in the collection; not reproduced.
+* Handwritten service statement by the veteran, written for the author in 2026, signed with his name and hometown. Source of the service dates, duty positions, awards, and qualifications above. Held in the collection; not reproduced.
 * Flag presentation certificate, Unit 2 Phoenix, 160th Special Operations Aviation Regiment (Airborne), "Operation Enduring Freedom, Afghanistan, Flown the 26th of February 2014," mounted on a wood plaque with the flag. Held in the collection; not reproduced.
-* Handwritten note from the veteran to the collector, sent with the flag, describing its placement in the nose cone of an MQ-1 Predator during a kinetic operation. Held in the collection; not reproduced.
-* Correspondence between the veteran and the collector, 2026.
+* Handwritten note from the veteran to the author, sent with the flag, describing its placement in the nose cone of an MQ-1 Predator during a kinetic operation. Held in the collection; not reproduced.
+* Correspondence between the veteran and the author, 2026.
 * ["Fort becomes home to newly activated Company E, 160th SOAR (A),"](https://www.army.mil/article/115647/fort_becomes_home_to_newly_activated_company_e_160th_soar_a) Army.mil, November 2013.
 * ["Comparing apples to elephants,"](https://www.army.mil/article/116700/comparing_apples_to_elephants) Army.mil, December 2013.
