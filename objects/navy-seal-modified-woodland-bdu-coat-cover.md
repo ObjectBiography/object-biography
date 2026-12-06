@@ -57,7 +57,7 @@ description: A field-modified woodland BDU coat with hook-and-loop fields and re
 
 ### Provenance
 * Brought by the veteran, with other uniforms, to a military surplus store in Taylorsville, Utah, in early November 2025. Store staff recorded his name as Mark Golden and identified him as a Navy SEAL. He also brought dive gear, which the store did not take
-* Bought from the store by a collector, November 2025. The lot included several three-color desert DCU coats with similar hook-and-loop modifications and a pair of DCU trousers bearing an embroidered "GOLDEN" name tape
+* Bought from the store by a collector, November 2025. The lot included a second modified woodland BDU coat, without the parachutist badge, several three-color desert DCU coats with similar hook-and-loop modifications, and a pair of DCU trousers bearing an embroidered "GOLDEN" name tape
 * The collector sold the rest of the lot to another collector and kept this coat and cover; acquired by the author from him in 2026
 * Attribution rests on the surname marked in both pieces, the matching name tape on DCU trousers from the same lot, the full name recorded by the store, and the petty officer first class rate. The veteran has not been contacted
 
