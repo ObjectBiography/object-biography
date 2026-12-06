@@ -78,7 +78,7 @@ description: A second model MACV-SOG One-Zero vest marked GROSS and B+, attribut
 * ["SOG Veteran: SP4 Frederick Howard, RT New Jersey,"](http://www.modernforces.com/uniforms_Howard_10_jacket.htm) Modern Forces.
 * ["RT California / FOB-2 CCC Kontum,"](https://sogsite.com/rt-california/) History of MACV-SOG.
 * ["Richard R. Gross,"](https://sogsite.com/richard-r-gross/) History of MACV-SOG, photographs of RT New Jersey, including a team photo captioned with team positions.
-* ["MACV-SOG Second Model 1-0 Vest,"](https://www.alexautographs.com/auction-lot/macv-sog-second-model-1-0-vest_B68434DB0D) Alexander Historical Auctions, lot 924, November 14, 2018 (passed). Attributed to Frederick Howard of RT New Jersey and offered with a letter of authenticity from Jason M. Hardy.
+* ["MACV-SOG Second Model 1-0 Vest,"](https://www.alexautographs.com/auction-lot/macv-sog-second-model-1-0-vest_B68434DB0D) Alexander Historical Auctions, lot 924, November 14, 2018 (passed); reoffered as [lot 1424](https://www.alexautographs.com/auction-lot/macv-sog-second-model-1-0-vest_BA5474AB90), May 1, 2019 (sold). Attributed to Frederick Howard of RT New Jersey, with a 2013 photograph of Howard holding the vest, a period photograph of Howard in Vietnam, and a letter of authenticity from Jason M. Hardy.
 * ["First pattern One-Zero Vest,"](https://www.modernforces.com/uniforms_firstmodel_onezerovest.htm) Modern Forces; vest sourced through Jason Hardy.
 * ["Steve Perry: One-Zero: ST New Jersey,"](https://modernforces.com/veterans_steve_perry.htm) Modern Forces interview.
 * ["Lynne M. Black Jr: RT Alabama and RT Idaho,"](https://modernforces.com/veterans_lynne_black_1.htm) Modern Forces interview, part 2.
