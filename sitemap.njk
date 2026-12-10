@@ -30,7 +30,7 @@ eleventyExcludeFromCollections: true
   {%- if site.showEssays or not page.url.startsWith("/essays/") %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
-    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <lastmod>{{ (page.data.updated or page.date) | isoDate }}</lastmod>
     {%- for img in page.data.images %}
     <image:image>
       <image:loc>{{ site.url }}{{ img.src }}</image:loc>

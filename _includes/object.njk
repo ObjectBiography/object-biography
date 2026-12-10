@@ -27,7 +27,8 @@ ogType: article
     "description": "{{ description or site.description }}",
     "image": [{% for img in images %}"{{ site.url }}{{ img.src }}"{% if not loop.last %}, {% endif %}{% endfor %}],
     "url": "{{ site.url }}{{ page.url }}",
-    "datePublished": "{{ page.date | isoDate }}"
+    "datePublished": "{{ page.date | isoDate }}"{% if updated %},
+    "dateModified": "{{ updated | isoDate }}"{% endif %}
   }
   </script>
   {% if era %}

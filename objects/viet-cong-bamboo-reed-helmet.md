@@ -32,7 +32,7 @@ images:
   - src: /images/viet-cong-reed-helmet-three-quarter-view.jpg
     caption: Three-Quarter View of the Early Viet Cong Camouflage Reed Helmet
     alt: Three-quarter view of an early Viet Cong camouflage helmet.
-date: 2024-03-01
+date: 2026-06-22
 category:
   - Vietnam War
 tags:

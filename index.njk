@@ -6,7 +6,7 @@ eleventyExcludeFromCollections: true
 ---
 <section class="hero">
   <h1 class="visually-hidden">Object Biography</h1>
-  <p class="tagline">A collection of military objects and their documented histories.</p>
+  <p class="tagline">Documenting military objects and their histories.</p>
   <nav class="era-links" aria-label="Browse by era">
     {% for era in collections.eraPages %}<a href="/objects/{{ era.slug }}/">{{ era.name }}</a>{% endfor %}
   </nav>
@@ -34,6 +34,13 @@ eleventyExcludeFromCollections: true
     </a>
   </nav>
   {% endif %}
+</section>
+
+<section class="about-section" aria-labelledby="about-heading">
+  <h2 id="about-heading">About Object Biography</h2>
+  <p>Object Biography is an independent archive dedicated to military history and material culture. Spanning World War II, the Cold War, Vietnam, and the Global War on Terror, the collection documents original uniforms, insignia, equipment, and personal effects, with a particular emphasis on U.S. Special Operations Forces.</p>
+  <p>Through documented provenance, archival research, and firsthand accounts, the project explores the histories of these objects and the people who carried, wore, and used them.</p>
+  <p><a class="about-link" href="/what-is-object-biography/">Learn more about the project</a></p>
 </section>
 
 {% if site.showEssays %}

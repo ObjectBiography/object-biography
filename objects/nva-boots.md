@@ -23,7 +23,8 @@ images:
   - src: /images/vietnam-nva-boots-rubber-sidewall-stitched-upper.jpg
     alt: North Vietnamese jungle boots showing the molded rubber sidewall joined to the stitched canvas upper.
     caption: Detail showing the molded rubber sidewall bonded to the stitched canvas upper.
-date: 2024-07-20
+date: 2026-06-23
+updated: 2026-11-28
 category:
   - Vietnam War
 tags:

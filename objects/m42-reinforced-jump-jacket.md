@@ -7,7 +7,7 @@ images:
     caption: Overall view of the rigger-reinforced M42 jump jacket showing gray canvas reinforcements on the elbows and pocket gussets. The laundry identification "H 0608" is visible inside the collar.
     alt: WWII M42 reinforced jump jacket 82nd Airborne gray rigger reinforcement laundry identification H 0608
   - src: /images/m42-reinforced-jump-jacket-front-view.jpg
-    caption: Front view of the M42 jump jacket showing the original belt, 101st-style pocket configuration, and gray 82nd Airborne rigger reinforcements.
+    caption: Front view of the M42 jump jacket showing the original belt and the gray 82nd Airborne rigger reinforcements on the pockets.
     alt: World War II M42 jump jacket front view 82nd Airborne rigger reinforced
   - src: /images/m42-reinforced-jump-jacket-pocket-gusset-reinforcement.jpg
     caption: Gray duck canvas reinforcement sewn over the lower pocket gusset to strengthen the M42 jump jacket for combat jumps.
