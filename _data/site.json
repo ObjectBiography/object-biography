@@ -2,6 +2,7 @@
   "name": "Object Biography",
   "url": "https://objectbiography.com",
   "description": "A collection of militaria and the stories behind them.",
+  "homeTitle": "Object Biography | Documented Militaria & Veteran Histories",
   "defaultImage": "/images/og-card-v2.png",
   "showEssays": false,
   "buttondownUsername": "ObjectBiography",

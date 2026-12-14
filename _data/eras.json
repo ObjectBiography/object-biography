@@ -2,6 +2,7 @@
   {
     "name": "World War II",
     "slug": "world-war-ii",
+    "pageTitle": "WWII Airborne & Ranger",
     "matches": [
       "World War II"
     ],
@@ -18,6 +19,7 @@
   {
     "name": "Cold War & Vietnam",
     "slug": "cold-war-vietnam",
+    "pageTitle": "Vietnam War Special Forces & Cold War",
     "matches": [
       "Vietnam War",
       "Cold War"
@@ -36,6 +38,7 @@
     "name": "GWOT",
     "longName": "Global War on Terror",
     "slug": "gwot",
+    "pageTitle": "GWOT Special Forces & SEAL",
     "matches": [
       "GWOT"
     ],

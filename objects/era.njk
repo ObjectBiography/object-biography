@@ -7,7 +7,7 @@ pagination:
   alias: era
 permalink: "/objects/{{ era.slug }}/"
 eleventyComputed:
-  title: "{% if era.longName %}{{ era.longName | safe }} ({{ era.name | safe }}){% else %}{{ era.name | safe }}{% endif %} Militaria"
+  title: "{% if era.pageTitle %}{{ era.pageTitle | safe }}{% elif era.longName %}{{ era.longName | safe }} ({{ era.name | safe }}){% else %}{{ era.name | safe }}{% endif %} Militaria"
   description: "{{ era.metaDescription }}"
 ---
 <nav class="breadcrumb" aria-label="Breadcrumb">

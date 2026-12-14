@@ -1,11 +1,11 @@
 ---
 layout: base.njk
 title: Home
-description: A collection of militaria and the stories behind them — bring-back items, GWOT-era gear, and the veterans' accounts behind each object.
+description: "Documented militaria and the veterans behind it: WWII, Vietnam and GWOT uniforms, headgear and gear, with a focus on U.S. Special Operations Forces."
 eleventyExcludeFromCollections: true
 ---
 <section class="hero">
-  <h1 class="visually-hidden">Object Biography</h1>
+  <h1 class="visually-hidden">Object Biography: Documented Militaria and Veteran Histories</h1>
   <p class="tagline">Documenting military objects, their history and meaning.</p>
   <nav class="era-links" aria-label="Browse by era">
     {% for era in collections.eraPages %}<a href="/objects/{{ era.slug }}/">{{ era.name }}</a>{% endfor %}
@@ -69,3 +69,28 @@ eleventyExcludeFromCollections: true
   {% endif %}
 </section>
 {% endif %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "{{ site.name }}",
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}/images/emblem.svg",
+      "description": "An independent archive of documented militaria and the veterans behind it, with a focus on U.S. Special Operations Forces.",
+      "sameAs": ["{{ site.instagramUrl }}"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "name": "{{ site.name }}",
+      "alternateName": "Object Biography Militaria",
+      "url": "{{ site.url }}/",
+      "publisher": {"@id": "{{ site.url }}/#organization"}
+    }
+  ]
+}
+</script>

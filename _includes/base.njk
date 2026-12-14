@@ -10,7 +10,7 @@
   {% if pageTitle %}
   <title>{{ title }} | {{ site.name }}</title>
   {% else %}
-  <title>{{ site.name }} — {{ site.description }}</title>
+  <title>{{ site.homeTitle or (site.name + " — " + site.description) }}</title>
   {% endif %}
 
   <meta name="description" content="{{ description or site.description }}">
