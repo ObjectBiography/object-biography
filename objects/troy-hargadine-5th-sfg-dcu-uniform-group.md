@@ -37,6 +37,8 @@ tags:
   - Uniform
   - Camouflage
   - Airborne
+  - Special Operations
+  - Afghanistan
 description: Two DCU blouses attributed to a 5th Special Forces Group medical sergeant (18D) who served in the Gulf War and the opening months of the war in Afghanistan.
 ---
 

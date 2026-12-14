@@ -30,6 +30,7 @@ category:
 tags:
   - Special Forces
   - Headgear
+  - Special Operations
 description: "Two 10th SFG(A) reenlistment caps, one with the First Special Service Force spearhead, one with the Special Force wings of the Jedburghs."
 ---
 

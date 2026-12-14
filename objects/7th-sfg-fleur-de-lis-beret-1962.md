@@ -23,6 +23,7 @@ tags:
   - Vietnam War
   - Special Forces
   - Headgear
+  - Special Operations
 description: A 1962-dated Canadian-made Fleur de Lis green beret with a red satin 7th Special Forces Group flash and an early "skull harp" Special Forces distinctive unit insignia.
 ---
 

@@ -68,6 +68,7 @@ tags:
   - Riverine
   - Vietnam War
   - Camouflage
+  - Tigerstripe
 description: A tigerstripe uniform, captured Viet Cong flag, and Buck knife acquired directly from a Task Force 116 PBR boat captain who served in Vietnam.
 ---
 

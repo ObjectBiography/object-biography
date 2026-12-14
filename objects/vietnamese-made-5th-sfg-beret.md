@@ -17,6 +17,7 @@ tags:
   - Vietnam War
   - Special Forces
   - Headgear
+  - Special Operations
 description: An unworn green beret made in Saigon by Phuoc-Thanh, with a hand-embroidered 5th Special Forces Group (Airborne) flash.
 ---
 

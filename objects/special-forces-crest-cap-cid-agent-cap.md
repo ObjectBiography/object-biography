@@ -43,6 +43,9 @@ tags:
   - Headgear
   - Special Forces
   - GWOT
+  - Special Operations
+  - Theater-Made
+  - Iraq
 description: An Iraq theater-made Special Forces crest cap inscribed to "Jason" and a CID Agent cap, said to be from a Secret Service agent and CID investigator.
 ---
 

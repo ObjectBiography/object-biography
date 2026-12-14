@@ -94,6 +94,8 @@ tags:
   - UDT
   - Camouflage
   - Headgear
+  - Special Operations
+  - Theater-Made
 description: Uniforms of a SEAL Team ONE Master Chief and published author, attributed through his Navy personnel records.
 ---
 

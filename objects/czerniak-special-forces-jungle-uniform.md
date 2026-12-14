@@ -38,6 +38,7 @@ tags:
   - Vietnam War
   - Special Forces
   - Uniform
+  - Special Operations
 description: A 1963-dated jungle uniform worn by Special Forces Master Sergeant Henry T. "Hank" Czerniak, identified by his name tape, surname markings, and a laundry stamp matching his Army service number.
 ---
 

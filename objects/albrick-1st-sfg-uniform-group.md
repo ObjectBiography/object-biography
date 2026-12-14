@@ -51,6 +51,7 @@ tags:
   - Laos
   - Uniform
   - Airborne
+  - Special Operations
 description: A 1961 Fleur de Lis beret with the early solid-gold 1st SFG flash, two short-sleeve utility shirts and a field cap of a three-war Special Forces officer.
 ---
 

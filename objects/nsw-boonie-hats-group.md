@@ -49,6 +49,7 @@ tags:
   - Headgear
   - Camouflage
   - GWOT
+  - Special Operations
 description: Three GWOT-era boonie hats bearing the same surname — olive drab, three-color desert, and AOR1 with a SEAL Trident and NSWC/JSOC markings.
 ---
 

@@ -38,6 +38,7 @@ tags:
   - Vietnam War
   - Airborne
   - Uniform
+  - Theater-Made
 description: A 173rd Airborne Brigade jungle jacket attributed to a Specialist Four named on the Operation Junction City combat jump roster of February 22, 1967.
 ---
 

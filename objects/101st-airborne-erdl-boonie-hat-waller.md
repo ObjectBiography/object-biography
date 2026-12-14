@@ -36,6 +36,7 @@ tags:
   - Airborne
   - Headgear
   - Camouflage
+  - Theater-Made
 description: A theater-made ERDL boonie hat with 101st Airborne insignia and WALLER and NEBRASKA embroidered on the brim, attributed to the soldier who wore it.
 ---
 

@@ -45,6 +45,9 @@ tags:
   - Special Forces
   - Camouflage
   - Helmet
+  - Special Operations
+  - Afghanistan
+  - Iraq
 description: A high-cut ACH helmet, MultiCam field shirt, boots, and a flag flown over Afghanistan and presented by the 160th SOAR, from a 5th Special Forces Group Master Sergeant and Purple Heart recipient.
 ---
 

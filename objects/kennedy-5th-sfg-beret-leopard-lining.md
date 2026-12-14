@@ -18,6 +18,7 @@ tags:
   - Vietnam War
   - Headgear
   - Airborne
+  - Special Operations
 description: A 5th SFG(A) green beret with a leopard-print lining installed in Nha Trang in 1968, from the Company C intelligence officer, Vietnam, 1968–69.
 ---
 

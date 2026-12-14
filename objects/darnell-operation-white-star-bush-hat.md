@@ -30,6 +30,8 @@ tags:
   - Laos
   - Headgear
   - Camouflage
+  - Special Operations
+  - Theater-Made
 description: A theater-made camouflage parachute bush hat worn by a Special Forces lieutenant with Detachment FA-7A at Muang Sing, Laos, during Operation White Star.
 ---
 

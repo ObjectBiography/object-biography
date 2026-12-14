@@ -48,6 +48,9 @@ tags:
   - Uniform
   - Camouflage
   - Airborne
+  - ODA
+  - Special Operations
+  - Afghanistan
 description: A combat top tailor-made in Afghanistan from an ODA 7113 t-shirt and woodland BDU sleeves, with modified BDU trousers and UCP headgear.
 ---
 

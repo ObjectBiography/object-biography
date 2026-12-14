@@ -34,6 +34,7 @@ tags:
   - Vietnam War
   - Laos
   - Uniform
+  - Theater-Made
 description: A 1970 Alpha Industries L-2B flight jacket with a theater-made Raven FAC patch, attributed to a Raven Forward Air Controller who flew in Laos.
 ---
 

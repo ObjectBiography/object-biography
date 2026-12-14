@@ -23,8 +23,8 @@ ogType: article
   {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    "name": "{{ title }}",
-    "description": "{{ description or site.description }}",
+    "name": {{ title | dump | safe }},
+    "description": {{ (description or site.description) | dump | safe }},
     "image": [{% for img in images %}"{{ site.url }}{{ img.src }}"{% if not loop.last %}, {% endif %}{% endfor %}],
     "url": "{{ site.url }}{{ page.url }}",
     "datePublished": "{{ page.date | isoDate }}"{% if updated %},

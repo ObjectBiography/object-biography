@@ -24,6 +24,7 @@ tags:
   - Uniform
   - Camouflage
   - GWOT
+  - Special Operations
 description: A six-color desert "chocolate chip" DCU top with a 1997 contract date, attributed to a DEVGRU operator and acquired in the Virginia Beach area.
 ---
 

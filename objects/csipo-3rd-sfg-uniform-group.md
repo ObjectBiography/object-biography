@@ -46,6 +46,8 @@ tags:
   - Uniform
   - Camouflage
   - Airborne
+  - Special Operations
+  - Afghanistan
 description: A 3rd SFG(A) grouping put away around 2004–06 — beret, desert and woodland coats, a field-modified DCU, boonie hat and shemagh.
 ---
 

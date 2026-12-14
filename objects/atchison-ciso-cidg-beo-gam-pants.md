@@ -31,6 +31,7 @@ tags:
   - CIDG
   - Uniform
   - Camouflage
+  - Special Operations
 description: A pair of CISO CIDG trousers in beo gam camouflage from SP5 Mark L. Atchison III, Silver Star recipient with Detachment A-411 at My Phuoc Tay in 1967.
 ---
 

@@ -30,6 +30,7 @@ tags:
   - Headgear
   - Camouflage
   - GWOT
+  - Special Operations
 description: A field-modified woodland BDU coat with hook-and-loop fields and relocated pockets, and an eight-point cover with E-6 rate, from a Navy SEAL's uniform lot.
 ---
 

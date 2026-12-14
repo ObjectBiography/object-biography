@@ -36,6 +36,7 @@ tags:
   - Uniform
   - Camouflage
   - Airborne
+  - Special Operations
 description: Three U.S. Army uniforms attributed to a 7th Special Forces Group First Sergeant, including a woodland BDU stamped Property of U.S. CIF Panama.
 ---
 

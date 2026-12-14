@@ -34,6 +34,7 @@ tags:
   - Mike Force
   - Headgear
   - Camouflage
+  - Special Operations
 description: A CISO Beo Gam camouflage patrol cap owned by the Special Forces captain commanding the A Camp near Bon Sar Pa, South Vietnam, in 1964.
 ---
 

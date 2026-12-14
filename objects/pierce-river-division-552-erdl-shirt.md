@@ -37,6 +37,7 @@ tags:
   - Vietnam War
   - Camouflage
   - Uniform
+  - Theater-Made
 description: A Vietnamese-tailored ERDL camouflage shirt named to PIERCE, with theater-made River Division 552 insignia, and River Division 552 patrol records from 1969 listing a Gunner's Mate Second Class Pierce.
 ---
 

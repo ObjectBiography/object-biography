@@ -33,6 +33,8 @@ tags:
   - Special Forces
   - Afghanistan
   - T-Shirt
+  - ODA
+  - Special Operations
 description: Two 3rd Battalion, 7th Special Forces Group (Airborne) team shirts, one for Task Force 73 in Afghanistan during OEF VIII, 2006, and one for ODA 781, the "Murcielagos," acquired together in Oklahoma City.
 ---
 

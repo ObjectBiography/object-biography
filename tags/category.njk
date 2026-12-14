@@ -7,8 +7,8 @@ pagination:
   alias: tag
 permalink: "/tags/{{ tag.slug }}/"
 eleventyComputed:
-  title: "{{ tag.name }}"
-  description: "Objects and essays tagged {{ tag.name }}."
+  title: "{{ tagPages[tag.slug].pageTitle if tagPages[tag.slug] else tag.name }}"
+  description: "{{ tagPages[tag.slug].metaDescription if tagPages[tag.slug] else ('Objects and essays tagged ' + tag.name + '.') }}"
   # Tag pages with fewer than site.tagIndexMinItems objects stay browsable
   # but ask search engines not to index them (and are left out of the
   # sitemap). They become indexable automatically once they reach the
@@ -20,7 +20,8 @@ eleventyComputed:
   canonicalPath: "{% for era in eras %}{% if tag.slug in era.tagSlugs %}/objects/{{ era.slug }}/{% endif %}{% endfor %}"
 ---
 <a class="back-link" href="/tags/">&larr; All Tags</a>
-<h1>{{ tag.name }}</h1>
+<h1>{{ tagPages[tag.slug].pageTitle if tagPages[tag.slug] else tag.name }}</h1>
+{% if tagPages[tag.slug] %}<div class="era-intro">{% for para in tagPages[tag.slug].intro %}<p>{{ para }}</p>{% endfor %}</div>{% endif %}
 <div class="gallery-grid">
   {% for item in tag.items | reverse %}
     <a class="gallery-item" href="{{ item.url }}">

@@ -35,6 +35,7 @@ tags:
   - GWOT
   - Uniform
   - Camouflage
+  - Special Operations
 description: A modified three-color DCU top with a Farsi name tape, grouped with a wrist coach holding handwritten radio channels, callsigns, and brevity codes.
 ---
 

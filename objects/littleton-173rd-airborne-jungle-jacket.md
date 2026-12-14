@@ -29,6 +29,7 @@ tags:
   - Vietnam War
   - Airborne
   - Uniform
+  - Theater-Made
 description: A 1969-contract jungle jacket named to LITTLETON, with theater-made 173rd Airborne Brigade insignia on both shoulders and theater-made Combat Infantryman Badge, parachutist wings, and tapes.
 ---
 

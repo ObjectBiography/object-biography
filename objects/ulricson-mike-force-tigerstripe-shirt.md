@@ -52,6 +52,9 @@ tags:
   - Mike Force
   - Airborne
   - Camouflage
+  - Special Operations
+  - Tigerstripe
+  - Theater-Made
 description: A tigerstripe shirt with ULRICSON and MIKE FORCE tapes, identified by the 5th Special Forces veteran who wore it, with his own 2009 written account.
 ---
 

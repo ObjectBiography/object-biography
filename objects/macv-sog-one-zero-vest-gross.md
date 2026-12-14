@@ -35,6 +35,7 @@ tags:
   - Special Forces
   - MACV-SOG
   - Load-Bearing Equipment
+  - Special Operations
 description: A second model MACV-SOG One-Zero vest marked GROSS and B+, attributed to Richard R. "Moose" Gross of RT New Jersey, FOB 1 Phu Bai, 1968.
 ---
 

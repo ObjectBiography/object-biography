@@ -54,6 +54,8 @@ tags:
   - GWOT
   - Special Forces
   - Afghanistan
+  - ODA
+  - Special Operations
 description: Two team ball caps and a "Los Fantasmas" patch from ODA 7226, 2nd Battalion, 7th SFG(A), from an 18B weapons sergeant with multiple Afghanistan tours.
 ---
 

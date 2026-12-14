@@ -34,6 +34,9 @@ tags:
   - Uniform
   - Camouflage
   - Airborne
+  - ODA
+  - Special Operations
+  - Iraq
 description: Two DCU blouses worn by a 7th Special Forces Group warrant officer with ODA 774 in Iraq in 2005, documented with period photographs.
 ---
 
