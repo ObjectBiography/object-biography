@@ -65,4 +65,4 @@ description: A 1970 Alpha Industries L-2B flight jacket with a theater-made Rave
 ### Sources
 
 * Craig W. Duehring, *The Lair of Raven* (2014), period photographs as reproduced by Special Forces Association Chapter 78.
-* ["Original Vietnam Ravens / CIA / Laos L-2B / MA-1 Flight Jacket,"](https://www.youtube.com/watch?v=_YU3y-2KqUo) video by the author on this jacket, YouTube, 2020.
+* ["Original Vietnam Ravens / CIA / Laos L-2B Flight Jacket,"](https://www.youtube.com/watch?v=_YU3y-2KqUo) video by the author on this jacket, YouTube, 2020.
