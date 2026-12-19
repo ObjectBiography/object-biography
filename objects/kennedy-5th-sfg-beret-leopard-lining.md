@@ -75,3 +75,4 @@ description: A 5th SFG(A) green beret with a leopard-print lining installed in N
 * National Personnel Records Center correspondence and military service records, October 2009.
 * Stephen Sherman, [CIB/CMB and VN Jump Wing Awards to Special Forces in Vietnam](https://www.specialforcesbooks.com/CIBVNJW.htm), Radix Press, p. 63.
 * Personal correspondence with Stephen Sherman concerning Kennedy's 1968–1969 assignment.
+* ["Vietnam 5th Special Forces Group Beret w/ Custom Cheetah Print Lining,"](https://www.youtube.com/watch?v=sAH2H5HVhW4) video by the author on this beret, YouTube, 2020.

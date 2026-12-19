@@ -55,6 +55,7 @@ description: A CISO Beo Gam camouflage patrol cap owned by the Special Forces ca
 
 * Signed provenance letter from Jason M. Hardy.
 * Copies of Darnell's military service records.
+* ["Vietnam Special Forces Camouflage Bush Hat & CIDG Patrol Cap,"](https://www.youtube.com/watch?v=aAD_WBAIJzc) video by the author on this cap and Darnell's White Star bush hat, YouTube, 2020.
 
 ### Related Objects
 

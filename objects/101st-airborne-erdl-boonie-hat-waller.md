@@ -61,3 +61,4 @@ description: A theater-made ERDL boonie hat with 101st Airborne insignia and WAL
 ### Sources
 
 * Obituary of Jimmy Dwayne Waller, *Lincoln Journal Star*.
+* ["Original 101st Airborne ERDL Boonie Hat - Theater-Made Vietnam,"](https://www.youtube.com/watch?v=4_EV1ka9smc) video by the author on this hat, YouTube, 2020.

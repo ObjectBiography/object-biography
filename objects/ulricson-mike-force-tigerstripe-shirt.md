@@ -125,3 +125,4 @@ My time in the Mike Force & with the Rhade will be forever etched in my being fo
 
 * Written questionnaire completed by Ulricson, returned March 9, 2009.
 * Ulricson's 1969 photographs and handwritten notes, provided to the author.
+* ["Original Vietnam Special Forces / Mike Force Tigerstripe Camo Uniform,"](https://www.youtube.com/watch?v=BY96_qfd4YA) video by the author on this shirt, YouTube, 2020.

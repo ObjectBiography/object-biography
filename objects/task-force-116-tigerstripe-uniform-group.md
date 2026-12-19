@@ -111,3 +111,4 @@ description: A tigerstripe uniform, captured Viet Cong flag, and Buck knife acqu
 ### Sources
 
 * Firsthand account of Lt. j.g. Harry Weber, provided to the author at acquisition.
+* ["Tigerstripe Camouflage Uniform: Vietnam Brown Water Navy / PBR Veteran,"](https://www.youtube.com/watch?v=ihNCkZZaLNI) video by the author on this group, YouTube, 2020.

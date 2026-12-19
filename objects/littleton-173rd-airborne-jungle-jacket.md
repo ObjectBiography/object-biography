@@ -51,3 +51,7 @@ description: A 1969-contract jungle jacket named to LITTLETON, with theater-made
 ### Additional History
 
 * Anyone with information about the soldier named Littleton who served with the 173rd Airborne Brigade in Vietnam, or who may have served alongside him, is encouraged to [contact Object Biography](/contact/). Photographs, recollections, and additional context would be greatly appreciated in helping identify him and preserve his service history.
+
+### Sources
+
+* ["Original 1969 Vietnam Jungle Jacket 173rd Airborne,"](https://www.youtube.com/watch?v=TcZAMDA_qK0) video by the author on this jacket, YouTube, 2020.
