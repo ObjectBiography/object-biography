@@ -138,7 +138,7 @@ Joseph D. Celeski wore the uniform of the Army for thirty years. He enlisted in 
 
 ## Provenance
 
-* In January 2015 Celeski went through his garage and put together a box of his uniforms and insignia for Gary Perkowski, a Special Forces historian and the author of a reference work on Special Forces team insignia. Most of his best pieces, he wrote, were already on display at home or had gone to the Special Forces museum.
+* In January 2015 Celeski went through his garage and put together a box of his uniforms and insignia for Gary Perkowski, a Special Forces historian and the author of [*US Army Special Forces Team History and Insignia 1975 to the Present*](https://schifferbooks.com/products/us-army-spcl-forceshist) (Schiffer, 2017). Most of his best pieces, he wrote, were already on display at home or had gone to the Special Forces museum.
 * On January 20, 2015, he signed a letter of authenticity listing the items, describing them as personally owned and paid for by him, and certifying that they were worn during his career in Special Forces. A photograph taken on January 19, 2015, shows the items laid out with him.
 * The letter also lists a set of woodland BDUs and a set of jungle fatigues, which are not part of this group.
 * He also sent a sheet of photographs, dated January 22, 2015, showing him in the uniforms, along with his biography and career history.
