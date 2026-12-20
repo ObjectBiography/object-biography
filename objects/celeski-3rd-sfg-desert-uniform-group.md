@@ -5,31 +5,31 @@ thumbnail: /images/celeski-3rd-sfg-desert-uniform-group-600x600.jpg
 images:
   - src: /images/celeski-3rd-sfg-desert-uniform-group-1200x1200.jpg
     caption: "Desert Uniform, Patrol Cap, and Jungle Boots"
-    alt: "Three-color desert camouflage coat with CELESKI and U.S. ARMY tapes, laid flat with matching folded trousers, a desert patrol cap with a colonel's eagle, and a pair of black and olive jungle boots."
+    alt: "COL Joseph D. Celeski's three-color desert camouflage coat with CELESKI and U.S. ARMY tapes, laid flat with matching folded trousers, a desert patrol cap with a colonel's eagle, and a pair of black and olive jungle boots."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-cap-coat.jpg
     caption: "Desert Coat and Patrol Cap, Colonel's Rank"
-    alt: "Desert patrol cap and three-color desert coat on a mannequin, with colonel's eagles, Special Forces, Ranger and Airborne tabs, Special Forces patch, qualification badges and a U.S. Central Command patch on the right shoulder."
+    alt: "COL Joseph D. Celeski's desert patrol cap and three-color desert coat on a mannequin, with colonel's eagles, Special Forces, Ranger and Airborne tabs, Special Forces patch, qualification badges and a U.S. Central Command patch on the right shoulder."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-coat.jpg
     caption: "Tru-Spec Commercial Coat in Three-Color Desert Pattern"
-    alt: "Three-color desert camouflage coat laid flat, with subdued rank and branch on the collar, CELESKI and U.S. ARMY tapes, four qualification badges and shoulder patches on both sleeves."
+    alt: "COL Joseph D. Celeski's three-color desert camouflage coat laid flat, with subdued rank and branch on the collar, CELESKI and U.S. ARMY tapes, four qualification badges and shoulder patches on both sleeves."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-coat-insignia.jpg
     caption: "Combat Infantryman, Master Parachutist, Pathfinder, and Air Assault Badges"
-    alt: "Close view of the desert coat showing the CELESKI and U.S. ARMY tapes, a black colonel's eagle and brown crossed arrows on the collar, and four embroidered badges in brown thread."
+    alt: "Close view of COL Joseph D. Celeski's desert coat showing the CELESKI and U.S. ARMY tapes, a black colonel's eagle and brown crossed arrows on the collar, and four embroidered badges in brown thread."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-tru-spec-label.jpg
     caption: "Tru-Spec Label, 50% Cotton / 50% Nylon"
-    alt: "Green sewn label inside the desert coat reading 50% Cotton / 50% Nylon, Tru-Spec, with washing instructions."
+    alt: "Green sewn label inside COL Joseph D. Celeski's desert coat reading 50% Cotton / 50% Nylon, Tru-Spec, with washing instructions."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-cap.jpg
     caption: "Desert Patrol Cap with Colonel's Eagle"
-    alt: "Three-color desert patrol cap with a colonel's eagle embroidered in black on a tan patch."
+    alt: "COL Joseph D. Celeski's three-color desert patrol cap with a colonel's eagle embroidered in black on a tan patch."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-cap-interior.jpg
     caption: "Cap Interior with Ear Flap Removed, Sekri Industries, Size 7⅛"
-    alt: "Inside of the desert patrol cap with a tan sewn label reading Cap, Camouflage Pattern, Class 2, Sekri Industries, size 7 1/8."
+    alt: "Inside of COL Joseph D. Celeski's desert patrol cap, ear flap removed, with a tan sewn label reading Cap, Camouflage Pattern, Class 2, Sekri Industries, size 7 1/8."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-jungle-boots.jpg
     caption: "Jungle Boots Worn with Company B500, El Paso, 1985–87"
-    alt: "Pair of worn jungle boots with black leather lowers and olive nylon uppers, one upper marked with reddish paint."
+    alt: "Worn jungle boots of Joseph D. Celeski, with black leather lowers and olive nylon uppers, one upper marked with reddish paint."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-insignia.jpg
     caption: "Rank, Badges, and Insignia from His Uniforms"
-    alt: "Insignia laid out on white: a black shoulder mark with a colonel's eagle, crossed arrows, Senior Parachutist, Pathfinder and Air Assault badges, silver oak leaves, unit insignia, a Special Forces tab, a green felt leadership tab, a shoulder strap and a leather name tag."
+    alt: "Joseph D. Celeski's insignia laid out on white: a black shoulder mark with a colonel's eagle, crossed arrows, Senior Parachutist, Pathfinder and Air Assault badges, silver oak leaves, unit insignia, a Special Forces tab, a green felt leadership tab, a shoulder strap and a leather name tag."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-business-card.jpg
     caption: "Business Card from His Battalion Command, 5th SFG(A)"
     alt: "Worn white business card reading LTC Joseph D. Celeski, with crossed arrows over a desert vehicle at left and the 5th Special Forces Group flash at right."
