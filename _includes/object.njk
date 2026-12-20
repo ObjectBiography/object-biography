@@ -47,6 +47,7 @@ ogType: article
 
   <div class="detail-text">
     {{ content | safe }}
+    <p class="cite-page">Cite this page: {% if site.citationAuthor %}{{ site.citationAuthor }}. {% endif %}&ldquo;{{ title | citeTitle }}.&rdquo; <em>{{ site.name }}</em>, {{ page.date | longDate }}{% if updated %}, updated {{ updated | longDate }}{% endif %}. {{ site.url }}{{ page.url }}</p>
     <p class="looking-for-note"><em>Have something similar? See <a class="accent-link" href="/looking-for/">what I&rsquo;m looking for</a>.</em></p>
   </div>
 

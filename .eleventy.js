@@ -32,6 +32,20 @@ module.exports = function (eleventyConfig) {
     return date instanceof Date ? date.toISOString() : "";
   });
 
+  // "December 20, 2026" for the citation line. Front matter dates are UTC
+  // midnight, so format in UTC or they'd show as the day before in Omaha.
+  eleventyConfig.addFilter("longDate", (date) => {
+    return new Date(date).toLocaleDateString("en-US", {
+      year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
+    });
+  });
+
+  // A title going inside double quotes needs its own double quotes as singles:
+  // ODA 781 "Murcielagos," -> ODA 781 ‘Murcielagos,’
+  eleventyConfig.addFilter("citeTitle", (title) => {
+    return String(title).replace(/"([^"]*)"/g, "\u2018$1\u2019");
+  });
+
   eleventyConfig.addFilter("slugify", slugify);
   eleventyConfig.addFilter("eraFor", eraFor);
 

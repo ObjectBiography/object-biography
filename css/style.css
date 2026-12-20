@@ -514,6 +514,16 @@ main {
 }
 .detail-text a:hover { text-decoration-thickness: 2px; }
 
+.cite-page {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #666;
+  overflow-wrap: anywhere;
+}
+
 .looking-for-note {
   margin-top: 2rem;
   color: #555;
