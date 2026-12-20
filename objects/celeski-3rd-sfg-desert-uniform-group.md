@@ -6,6 +6,9 @@ images:
   - src: /images/celeski-3rd-sfg-desert-uniform-group-1200x1200.jpg
     caption: "Desert Uniform, Patrol Cap, and Jungle Boots"
     alt: "COL Joseph D. Celeski's three-color desert camouflage coat with CELESKI and U.S. ARMY tapes, laid flat with matching folded trousers, a desert patrol cap with a colonel's eagle, and a pair of black and olive jungle boots."
+  - src: /images/celeski-3rd-sfg-desert-uniform-group-portrait.jpg
+    caption: "COL Joseph D. Celeski in Desert Uniform (U.S. Special Forces Taps)"
+    alt: "COL Joseph D. Celeski outdoors in three-color desert uniform and patrol cap with colonel's eagle, CELESKI name tape and Special Forces, Ranger and Airborne tabs, with soldiers walking away behind him."
   - src: /images/celeski-3rd-sfg-desert-uniform-group-cap-coat.jpg
     caption: "Desert Coat and Patrol Cap, Colonel's Rank"
     alt: "COL Joseph D. Celeski's desert patrol cap and three-color desert coat on a mannequin, with colonel's eagles, Special Forces, Ranger and Airborne tabs, Special Forces patch, qualification badges and a U.S. Central Command patch on the right shoulder."
