@@ -21,7 +21,7 @@
 
   <!-- Open Graph -->
   <meta property="og:site_name" content="{{ site.name }}">
-  <meta property="og:title" content="{% if pageTitle %}{{ title }}{% else %}{{ site.homeTitle or site.name }}{% endif %}">
+  <meta property="og:title" content="{% if pageTitle %}{{ title }} | {{ site.name }}{% else %}{{ site.homeTitle or site.name }}{% endif %}">
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:type" content="{{ ogType or 'website' }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
@@ -29,7 +29,7 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if pageTitle %}{{ title }}{% else %}{{ site.homeTitle or site.name }}{% endif %}">
+  <meta name="twitter:title" content="{% if pageTitle %}{{ title }} | {{ site.name }}{% else %}{{ site.homeTitle or site.name }}{% endif %}">
   <meta name="twitter:description" content="{{ description or site.description }}">
   <meta name="twitter:image" content="{{ site.url }}{{ thumbnail or image or site.defaultImage }}">
 
