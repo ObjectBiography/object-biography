@@ -9,6 +9,9 @@ images:
   - src: /images/5th-sfg-painted-ach-helmet-iraq-2011.jpg
     caption: "The Veteran in Iraq, June 2011, with the Helmet on the Case Beside Him. Face, name tape and chest tag blurred."
     alt: "A soldier with his face blurred, standing in a room with wooden shelves in Army combat uniform and body armor, holding a camouflaged rifle. A helmet sits upside down on a hard case beside him."
+  - src: /images/5th-sfg-painted-ach-helmet-iraq-2011-detail.jpg
+    caption: "Detail of the June 2011 Photograph: the Helmet with Its Straps and Night Vision Mount in Place"
+    alt: "Close view of the helmet upside down on a hard case, muted green with darker and reddish patches, with chin straps, a night vision mount at the front and a headset inside it."
   - src: /images/5th-sfg-painted-ach-helmet-mount.jpg
     caption: "Outline of the Night Vision Mount. The mount was still attached when the helmet was repainted, so the older paint survives beneath it."
     alt: "Close view of the front of the helmet, showing a tall outline of darker, older paint with a single screw hole, surrounded by newer camouflage paint."
