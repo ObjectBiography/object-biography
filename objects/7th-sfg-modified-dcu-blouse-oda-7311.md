@@ -22,8 +22,8 @@ images:
     caption: "Left Chest: Stitch Marks from Removed Insignia"
     alt: "Close view of desert camouflage ripstop fabric above the left chest pocket, with small stitch holes and thread remnants where insignia were removed."
   - src: /images/7th-sfg-dcu-blouse-sleeve-cuff.jpg
-    caption: "Sleeve and Cuff"
-    alt: "A sleeve of the blouse folded across the front, showing the cuff and part of the added upper sleeve pocket."
+    caption: "Sleeve Cuff, Rolled as Received from Mendoza and as Worn in the 2008 Photograph"
+    alt: "A sleeve of the blouse folded across the front, showing the rolled cuff and part of the added upper sleeve pocket."
   - src: /images/7th-sfg-dcu-blouse-salt-lines.jpg
     caption: "Salt Lines on the Body of the Blouse"
     alt: "Close view of the body of the blouse showing faint pale, curving salt lines on the tan camouflage, with a sleeve lying on top at upper left."
@@ -58,6 +58,7 @@ description: "A DCU blouse worn in the 82nd Airborne, then modified for Special 
 * Pockets added to both upper sleeves, each with two hook-and-loop fields for removable patches.
 * Lower front pockets removed; their outlines remain on the fabric.
 * Salt lines from dried sweat run across the back and sides.
+* The sleeve cuffs were rolled when the blouse was received from Mendoza, in the same way he wears them in the 2008 photograph: a single wide turn.
 
 ## One Blouse, Two Units
 
