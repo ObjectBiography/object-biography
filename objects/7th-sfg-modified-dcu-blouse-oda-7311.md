@@ -95,5 +95,5 @@ description: "A DCU blouse worn in the 82nd Airborne, then modified for Special 
 ## Sources
 
 * Correspondence with Rod Mendoza, 2026.
-* Photograph dated September 13, 2008, provided by Rod Mendoza.
+* Original digital photograph, dated September 13, 2008, in both the printed date stamp and the camera file, provided by Rod Mendoza.
 * Dave Chace, ["Where This Brotherhood Began,"](https://www.army.mil/article/75608/where_this_brotherhood_began) U.S. Army, March 14, 2012.
