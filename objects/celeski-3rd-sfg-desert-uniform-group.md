@@ -42,6 +42,7 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 3rd SFG(A)
   - GWOT
   - Uniform
   - Camouflage

@@ -26,6 +26,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 1st SFG(A)
   - ODA
   - Special Operations
 description: "A Richardson trucker cap with the ODA 1225 team patch: a skull wearing the diver-down flag, flanked by sharks and the Special Forces dagger and arrows."

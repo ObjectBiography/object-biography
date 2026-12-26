@@ -43,6 +43,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 5th SFG(A)
   - Camouflage
   - Helmet
   - Special Operations

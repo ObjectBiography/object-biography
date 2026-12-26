@@ -32,6 +32,7 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 7th SFG(A)
   - GWOT
   - Uniform
   - Camouflage

@@ -25,6 +25,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 3rd SFG(A)
   - ODA
   - Special Operations
 description: A Condor MultiCam team ball cap for ODA 3322, Company B, 3rd Battalion, 3rd Special Forces Group (Airborne), embroidered with a fist and crossed arrows, acquired from a seller in Aberdeen, North Carolina.

@@ -53,6 +53,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 7th SFG(A)
   - Afghanistan
   - ODA
   - Special Operations

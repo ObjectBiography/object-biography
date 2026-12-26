@@ -20,6 +20,8 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 10th SFG(A)
+  - 7th SFG(A)
   - Headgear
   - Special Operations
 description: Two 1st Battalion, 1st Special Warfare Training Group (Airborne) instructor caps embroidered with World War II Special Force "Jedburgh" wings, one bearing the 7th SFG(A) flash and one the 10th SFG(A) flash.

@@ -82,7 +82,7 @@ module.exports = function (eleventyConfig) {
       });
     });
 
-    return Object.values(categoryMap).sort((a, b) => a.name.localeCompare(b.name));
+    return Object.values(categoryMap).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }));
   });
 
   // Categories that are NOT eras (Airborne, Special Forces, etc.). Era
@@ -100,7 +100,7 @@ module.exports = function (eleventyConfig) {
         map[slug].items.push(item);
       });
     });
-    return Object.values(map).sort((a, b) => a.name.localeCompare(b.name));
+    return Object.values(map).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }));
   });
 
   // Groups all objects AND essays by their `tags` front matter into one
@@ -128,7 +128,7 @@ module.exports = function (eleventyConfig) {
       });
     });
 
-    return Object.values(tagMap).sort((a, b) => a.name.localeCompare(b.name));
+    return Object.values(tagMap).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }));
   });
 
   // Filter pills for the /objects/ index page: every unique category AND
@@ -151,7 +151,7 @@ module.exports = function (eleventyConfig) {
       });
     });
 
-    return Object.values(filterMap).sort((a, b) => a.name.localeCompare(b.name));
+    return Object.values(filterMap).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }));
   });
 
   // Objects beyond the first 9 (newest first) — the ones the homepage

@@ -31,6 +31,7 @@ category:
 tags:
   - GWOT
   - Special Forces
+  - 7th SFG(A)
   - Afghanistan
   - T-Shirt
   - ODA

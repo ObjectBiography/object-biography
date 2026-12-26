@@ -19,6 +19,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 3rd SFG(A)
   - ODA
   - Special Operations
 description: A worn ODA 3436 team ball cap, 3rd Special Forces Group, embroidered with brass knuckles and "WE DEAL IN LEAD," acquired in Fayetteville, NC.

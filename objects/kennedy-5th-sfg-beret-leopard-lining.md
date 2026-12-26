@@ -15,6 +15,7 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 5th SFG(A)
   - Vietnam War
   - Headgear
   - Airborne

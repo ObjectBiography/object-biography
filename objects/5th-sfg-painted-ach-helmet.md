@@ -39,6 +39,7 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 5th SFG(A)
   - GWOT
   - Helmet
   - Camouflage

@@ -28,6 +28,7 @@ category:
 tags:
   - Vietnam War
   - Special Forces
+  - 5th SFG(A)
   - CIDG
   - Uniform
   - Camouflage

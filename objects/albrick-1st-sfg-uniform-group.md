@@ -48,6 +48,7 @@ category:
   - Special Forces
 tags:
   - Special Forces
+  - 1st SFG(A)
   - Laos
   - Uniform
   - Airborne

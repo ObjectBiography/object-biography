@@ -32,6 +32,7 @@ tags:
   - Headgear
   - GWOT
   - Special Forces
+  - 1st SFG(A)
   - ODA
   - Special Operations
 description: "A black rope cap from ODA 1134, 1st SFG(A). Its patch sets the Special Forces dagger and arrows over the emblem of Okinawa, the battalion's home."

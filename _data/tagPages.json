@@ -39,10 +39,10 @@
   },
   "oda": {
     "pageTitle": "Special Forces ODA Team Caps, Shirts and Insignia",
-    "metaDescription": "Special Forces ODA (A-Team) militaria: team ball caps, shirts, patches and uniforms from 1st, 3rd and 7th SFG(A) ODAs in Afghanistan and Iraq.",
+    "metaDescription": "Special Forces ODA (A-Team) militaria: team caps, shirts, patches and uniforms from 1st, 3rd, 5th and 7th SFG(A) ODAs in the Global War on Terror.",
     "intro": [
       "Items made for and worn by individual Special Forces Operational Detachment Alphas (ODAs), the twelve-man A-Teams at the core of every Special Forces Group. Unofficial team ball caps, shirts and patches carried each team's own name and imagery, and they rarely survive with a known history.",
-      "The collection includes ODA caps and shirts from 1st, 3rd and 7th Special Forces Groups, along with uniforms worn on named ODAs in Afghanistan and Iraq. Each page decodes the team's symbols and records what is known of its history."
+      "The collection includes ODA caps and shirts from 1st, 3rd and 7th Special Forces Groups, along with uniforms and a painted helmet from named ODAs in Afghanistan, Iraq and Syria. Each page decodes the team's symbols and records what is known of its history."
     ]
   },
   "special-operations": {
@@ -95,6 +95,38 @@
     "metaDescription": "Documented militaria from America's secret war in Laos: Operation White Star Special Forces uniforms and headgear, and a Raven FAC flight jacket.",
     "intro": [
       "Uniforms and headgear from America's covert involvement in Laos. From Operation White Star, the Special Forces training mission of 1959\u201362, come an attributed 1st Special Forces Group uniform group and a theater-made bush hat from Detachment FA-7A. From the later air war comes a Raven Forward Air Controller flight jacket with a hand-embroidered 1,000-missions patch."
+    ]
+  },
+  "1st-sfg-a": {
+    "pageTitle": "1st Special Forces Group (Airborne) Militaria",
+    "metaDescription": "1st Special Forces Group (Airborne) militaria: ODA 1134 and ODA 1225 team caps, and an officer's uniform group from Okinawa and Laos, 1960\u201363.",
+    "intro": [
+      "Uniforms and headgear of the 1st Special Forces Group (Airborne), long tied to Okinawa and the Pacific. The collection runs from an early 1960s officer's uniform group from Okinawa and Operation White Star in Laos to modern team caps from ODA 1134 and ODA 1225.",
+      "Each page records the markings, provenance and, where possible, the history of the soldier who wore the piece."
+    ]
+  },
+  "3rd-sfg-a": {
+    "pageTitle": "3rd Special Forces Group (Airborne) Militaria",
+    "metaDescription": "3rd Special Forces Group (Airborne) militaria: desert uniform groups from Afghanistan, 2002\u201306, and team ball caps from ODA 3322 and ODA 3436.",
+    "intro": [
+      "Uniforms and headgear of the 3rd Special Forces Group (Airborne) from the Global War on Terror: the desert uniform group of COL Joseph D. Celeski, a uniform grouping from Afghanistan in 2004\u201306, and team ball caps from ODA 3322 and ODA 3436.",
+      "Each page records the markings, provenance and, where possible, the history of the soldier who wore the piece."
+    ]
+  },
+  "5th-sfg-a": {
+    "pageTitle": "5th Special Forces Group (Airborne) Militaria",
+    "metaDescription": "5th Special Forces Group (Airborne) militaria: Vietnam War berets, CIDG and Mike Force pieces, and uniforms and helmets from Afghanistan, Iraq and Syria.",
+    "intro": [
+      "Uniforms, headgear and equipment of the 5th Special Forces Group (Airborne), from Vietnam to Syria. The Vietnam War material includes two berets, CIDG beo gam trousers and a Mike Force tigerstripe shirt. The later material includes desert uniforms from a medical sergeant who deployed to Afghanistan in 2001, a painted helmet from ODA 5432, a high cut helmet group and a tigerstripe combat shirt from ODA 5326.",
+      "Each page records the markings, provenance and, where possible, the history of the soldier who wore the piece."
+    ]
+  },
+  "7th-sfg-a": {
+    "pageTitle": "7th Special Forces Group (Airborne) Militaria",
+    "metaDescription": "7th Special Forces Group (Airborne) militaria: a 1962 beret, ODA team caps and shirts, and modified and tailor-made uniforms from Afghanistan and Iraq.",
+    "intro": [
+      "Uniforms and headgear of the 7th Special Forces Group (Airborne), from a 1962 Fleur de Lis beret to the Global War on Terror. The later material includes team shirts from Task Force 73 and ODA 781, caps and a patch from ODA 7226 \"Los Fantasmas,\" and uniforms from ODA 774, ODA 7113 and ODA 7311, several of them modified or tailor-made.",
+      "Each page records the markings, provenance and, where possible, the history of the soldier who wore the piece."
     ]
   }
 }
