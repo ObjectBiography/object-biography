@@ -7,8 +7,8 @@ images:
     caption: "Modified DCU Blouse, Front"
     alt: "Three-color desert camouflage DCU blouse on a mannequin, with two chest pockets, no lower pockets, and added pockets with hook-and-loop fields on both upper sleeves."
   - src: /images/7th-sfg-dcu-blouse-period-photo-2008.jpg
-    caption: "Rod Mendoza Wearing the Blouse, September 13, 2008"
-    alt: "Rod Mendoza standing in a sandy range area in front of a barrier wall, holding a rifle and wearing the DCU blouse, desert camouflage trousers, a tan ball cap with an American flag patch, a headset, sunglasses and a drop-leg holster."
+    caption: "Rod Mendoza Wearing the Blouse, Ghazni, Afghanistan, September 13, 2008"
+    alt: "Rod Mendoza standing in a sandy range area in front of a barrier wall, holding a rifle and wearing the DCU blouse, Romanian desert camouflage trousers, a tan ball cap with an American flag patch, a headset, sunglasses and a drop-leg holster."
   - src: /images/7th-sfg-dcu-blouse-pocket-comparison.jpg
     caption: "Right Chest Pocket in the 2008 Photograph (Left) and Today (Right). The camouflage meets the pocket seams in the same places."
     alt: "Two close views side by side of the same chest pocket on a desert camouflage blouse, one from 2008 and one recent, with the same brown shape above the pocket flap in both."
@@ -74,9 +74,11 @@ description: "A DCU blouse worn in the 82nd Airborne, then modified for Special 
 ## Afghanistan, 2008–10
 
 * Mendoza deployed with ODA 7311 in 2008 to Ghazni Province, where the team trained and fought alongside Afghan police and Afghan National Army Commandos.
-* A photograph dated September 13, 2008, shows him wearing the blouse. The camouflage pattern matches at the chest pockets, where the printed shapes meet the seams in the same places.
+* A photograph taken in Ghazni, dated September 13, 2008, shows him wearing the blouse. The camouflage pattern matches at the chest pockets, where the printed shapes meet the seams in the same places.
 * On the right sleeve is his call sign, or battle roster, patch: a rectangle marked "7311" with a pointed emblem and lines of text too small to read.
-* He wears the blouse with a drop-leg holster and what appear to be British desert DPM trousers. His tan ball cap has a subdued hook-and-loop American flag patch on the front, with what appears to be a metal Special Forces crest pinned through it.
+* He wears the blouse with a drop-leg holster and Romanian desert camouflage trousers. Romania's pattern was copied from British desert DPM, so the two look nearly alike.
+* Mendoza collects military camouflage patterns and traded uniforms with NATO allies in Afghanistan. He mainly wore their trousers.
+* His tan ball cap has a subdued hook-and-loop American flag patch on the front, with what appears to be a metal Special Forces crest pinned through it.
 * He deployed again with ODA 7311 in 2010, for Village Stability Operations in Baghlan Province. He recalls wearing the blouse only a couple of times before the team wore mostly BDUs.
 
 ## Military Service
@@ -97,3 +99,4 @@ description: "A DCU blouse worn in the 82nd Airborne, then modified for Special 
 * Correspondence with Rod Mendoza, 2026.
 * Original digital photograph, dated September 13, 2008, in both the printed date stamp and the camera file, provided by Rod Mendoza.
 * Dave Chace, ["Where This Brotherhood Began,"](https://www.army.mil/article/75608/where_this_brotherhood_began) U.S. Army, March 14, 2012.
+* ["Romania,"](https://camopedia.org/index.php/Romania) Camopedia.
