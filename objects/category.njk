@@ -9,6 +9,12 @@ permalink: "/objects/{{ cat.slug }}/"
 eleventyComputed:
   title: "{{ cat.name | safe }} Militaria"
   description: "{{ cat.name | safe }} militaria in the Object Biography collection, each with its documented history."
+  # If a tag page with its own intro covers the same subject (e.g.
+  # /tags/special-forces/), tell search engines that page is the main version.
+  canonicalPath: "{% if tagPages[cat.slug] %}/tags/{{ cat.slug }}/{% endif %}"
+  # Same rule as tag pages: fewer than site.tagIndexMinItems objects means
+  # hidden from search engines until the category grows.
+  noindex: "{% if cat.items.length < site.tagIndexMinItems %}yes{% endif %}"
 ---
 <a class="back-link" href="/objects/">&larr; All Objects</a>
 <h1>{{ cat.name }}</h1>

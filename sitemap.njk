@@ -46,9 +46,11 @@ eleventyExcludeFromCollections: true
   </url>
 {%- endfor %}
 {%- for cat in collections.branchCategories %}
+  {%- if cat.items.length >= site.tagIndexMinItems and not tagPages[cat.slug] %}
   <url>
     <loc>{{ site.url }}/objects/{{ cat.slug }}/</loc>
   </url>
+  {%- endif %}
 {%- endfor %}
 {%- for tag in collections.tagList %}
   {%- set dupOfEra = false %}
