@@ -39,10 +39,10 @@
   },
   "oda": {
     "pageTitle": "Special Forces ODA Team Caps, Shirts and Insignia",
-    "metaDescription": "Special Forces ODA (A-Team) militaria: team caps, shirts, patches and uniforms from 1st, 3rd, 5th and 7th SFG(A) ODAs in the Global War on Terror.",
+    "metaDescription": "Special Forces ODA (A-Team) militaria: team caps, shirts, patches and uniforms from 1st, 3rd, 5th, 7th and 10th SFG(A) ODAs in the Global War on Terror.",
     "intro": [
       "Items made for and worn by individual Special Forces Operational Detachment Alphas (ODAs), the twelve-man A-Teams at the core of every Special Forces Group. Unofficial team ball caps, shirts and patches carried each team's own name and imagery, and they rarely survive with a known history.",
-      "The collection includes ODA caps and shirts from 1st, 3rd and 7th Special Forces Groups, along with uniforms and a painted helmet from named ODAs in Afghanistan, Iraq and Syria. Each page decodes the team's symbols and records what is known of its history."
+      "The collection includes ODA caps and shirts from 1st, 3rd, 7th and 10th Special Forces Groups, along with uniforms and a painted helmet from named ODAs in Afghanistan, Iraq and Syria. Each page decodes the team's symbols and records what is known of its history."
     ]
   },
   "special-operations": {
@@ -127,6 +127,14 @@
     "intro": [
       "Uniforms and headgear of the 7th Special Forces Group (Airborne), from a 1962 Fleur de Lis beret to the Global War on Terror. The later material includes team shirts from Task Force 73 and ODA 781, caps and a patch from ODA 7226 \"Los Fantasmas,\" and uniforms from ODA 774, ODA 7113 and ODA 7311, several of them modified or tailor-made.",
       "Each page records the markings, provenance and, where possible, the history of the soldier who wore the piece."
+    ]
+  },
+  "10th-sfg-a": {
+    "pageTitle": "10th Special Forces Group (Airborne) Militaria",
+    "metaDescription": "10th Special Forces Group (Airborne) militaria: an ODA 0241 team cap, shirt, hoodie and patch, reenlistment caps and an SFQC instructor cap.",
+    "intro": [
+      "Headgear, shirts and insignia of the 10th Special Forces Group (Airborne), based at Fort Carson, Colorado. The collection includes a team cap, T-shirt, hoodie and patch from ODA 0241, a pair of reenlistment caps carrying emblems of the Second World War, and a Special Forces Qualification Course instructor cap with the 10th Group flash.",
+      "Each page records the markings and provenance of the pieces and what is known of the people who wore them."
     ]
   },
   "helmet": {
