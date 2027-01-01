@@ -1,5 +1,5 @@
 ---
-title: CISO CIDG Camouflage Cap — Camp A-311A Bon Sar Pa
+title: CISO CIDG Camouflage Cap — Camp A-311A Bon Sar Pa, 1964
 subtitle: United States Army Special Forces | South Vietnam | 1960s
 thumbnail: /images/darnell-ciso-beo-gam-cap-600x600.jpg
 images:

@@ -1,5 +1,5 @@
 ---
-title: 173rd Airborne Jungle Jacket — Operation Junction City Combat Jump
+title: 173rd Airborne Jungle Jacket — Operation Junction City Combat Jump, 1967
 subtitle: Vietnam War | 1966–1967
 thumbnail: /images/payne-173rd-jungle-jacket-600x600.jpg
 images:
